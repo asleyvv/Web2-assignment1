@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ad35eb27-4122-4d69-941a-0b2e3b2cd0b8",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Synth-pop",
+    "durationSec": 200,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "c14f0b55-27cf-4db9-ba1c-bfc61c37f4ab",
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "genre": "R&B",
+    "durationSec": 230,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "8f0145bd-3eed-4419-af03-86fc29ef46d3",
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "genre": "Pop",
+    "durationSec": 194,
+    "createdAt": "2026-12-01T11:00:00.000Z",
+    "updatedAt": "2026-12-01T11:00:00.000Z"
+  },
+  {
+    "id": "ffd3075a-f3c3-43a8-a8e7-3ce41ff3ff6b",
+    "title": "Ocean Eyes",
+    "artist": "Billie Eilish",
+    "genre": "Indie pop",
+    "durationSec": 200,
+    "createdAt": "2026-12-01T12:00:00.000Z",
+    "updatedAt": "2026-12-01T12:00:00.000Z"
+  },
+  {
+    "id": "88d93daa-a636-4f42-b7dd-99aaa6dd98fe",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "genre": "Grunge",
+    "durationSec": 301,
+    "createdAt": "2026-12-01T13:00:00.000Z",
+    "updatedAt": "2026-12-01T13:00:00.000Z"
+  },
+  {
+    "id": "ca80e664-cc75-46cd-9be8-3f07344e54ea",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "genre": "Rock",
+    "durationSec": 354,
+    "createdAt": "2026-12-01T14:00:00.000Z",
+    "updatedAt": "2026-12-01T14:00:00.000Z"
+  }
+]
