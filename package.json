@@ -1,0 +1,17 @@
+{
+  "name": "assignment1-zhanybekov",
+  "version": "1.0.0",
+  "description": "Songs JSON API in pure Node.js (Web Technologies 2, Assignment 1)",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Duman Zhanybekov",
+  "license": "ISC",
+  "dependencies": {}
+}
